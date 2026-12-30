@@ -1,0 +1,173 @@
+{
+  id: 'v1_ChdIdm8wYTlxYkVNQ0YwUEVQOGVxUWdRYxIXSHZvMGE5cWJFTUNGMFBFUDhlcVFnUWM',
+  status: 'requires_action',
+  usage: {
+    total_tokens: 92,
+    total_input_tokens: 72,
+    input_tokens_by_modality: [ { modality: 'text', tokens: 72 } ],
+    total_cached_tokens: 0,
+    total_output_tokens: 20,
+    total_tool_use_tokens: 0,
+    total_thought_tokens: 0,
+    initial_input_tokens: 72
+  },
+  created: '2026-12-30T12:33:34Z',
+  updated: '2026-12-30T12:33:34Z',
+  service_tier: 'standard',
+  steps: [
+    {
+      signature: 'ErcBCrQBAVjVB3sE7GJnN4iPzbPPK6Iu/AE26J+QP3eei5tRJ4DMXZz/+WF6gAdOalCOQZipYB0wpqwnq4nDSkwZCsow7Ky4gSBOzWD9BVixAOo2kY5mwgYCGkwcfqM5oaYKMO9nN74xmY22uTdQvV9AH80qY6Hv1+B6+yRnp0Y/dJeJ4ZjgjAf99aDmVqZWkB5U4YaHRCDl7u27uJzWI8yuu8nYqHp1S8GyfBmWoqIEcZcqLf5mpW2I',
+      type: 'thought'
+    },
+    {
+      id: 'call_7754009538834656642',
+      type: 'function_call',
+      name: 'getOrderStatus',
+      arguments: { orderId: 'A1001' }
+    }
+  ],
+  object: 'interaction',
+  model: 'gemini-3.1-flash-lite',
+  sdkHttpResponse: {
+    headers: {
+      'alt-svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000',
+      'content-encoding': 'gzip',
+      'content-type': 'application/json',
+      date: 'Wed, 30 Dec 2026 12:33:35 GMT',
+      server: 'scaffolding on HTTPServer2',
+      'server-timing': 'gfet4t7; dur=1544',
+      'transfer-encoding': 'chunked',
+      vary: 'Origin, X-Origin, Referer',
+      'x-content-type-options': 'nosniff',
+      'x-frame-options': 'SAMEORIGIN',
+      'x-xss-protection': '0'
+    },
+    responseInternal: Response {
+      [Symbol(state)]: {
+        aborted: false,
+        rangeRequested: false,
+        timingAllowPassed: true,
+        requestIncludesCredentials: true,
+        type: 'default',
+        status: 200,
+        timingInfo: {
+          startTime: 162.875542,
+          redirectStartTime: 0,
+          redirectEndTime: 0,
+          postRedirectStartTime: 162.875542,
+          finalServiceWorkerStartTime: 0,
+          finalNetworkResponseStartTime: 2566.572375,
+          finalNetworkRequestStartTime: 517.340583,
+          endTime: 0,
+          encodedBodySize: 615,
+          decodedBodySize: 897,
+          finalConnectionTimingInfo: {
+            domainLookupStartTime: 162.875542,
+            domainLookupEndTime: 162.875542,
+            connectionStartTime: 162.875542,
+            connectionEndTime: 162.875542,
+            secureConnectionStartTime: 162.875542,
+            ALPNNegotiatedProtocol: undefined
+          }
+        },
+        cacheState: '',
+        statusText: 'OK',
+        headersList: HeadersList {
+          cookies: null,
+          [Symbol(headers map)]: Map(11) {
+            'content-type' => { name: 'content-type', value: 'application/json' },
+            'vary' => { name: 'vary', value: 'Origin, X-Origin, Referer' },
+            'content-encoding' => { name: 'content-encoding', value: 'gzip' },
+            'date' => { name: 'date', value: 'Wed, 30 Dec 2026 12:33:35 GMT' },
+            'server' => { name: 'server', value: 'scaffolding on HTTPServer2' },
+            'x-xss-protection' => { name: 'x-xss-protection', value: '0' },
+            'x-frame-options' => { name: 'x-frame-options', value: 'SAMEORIGIN' },
+            'x-content-type-options' => { name: 'x-content-type-options', value: 'nosniff' },
+            'server-timing' => { name: 'server-timing', value: 'gfet4t7; dur=1544' },
+            'alt-svc' => {
+              name: 'alt-svc',
+              value: 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'
+            },
+            'transfer-encoding' => { name: 'transfer-encoding', value: 'chunked' }
+          },
+          [Symbol(headers map sorted)]: [
+            [
+              'alt-svc',
+              'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'
+            ],
+            [ 'content-encoding', 'gzip' ],
+            [ 'content-type', 'application/json' ],
+            [ 'date', 'Wed, 30 Dec 2026 12:33:35 GMT' ],
+            [ 'server', 'scaffolding on HTTPServer2' ],
+            [ 'server-timing', 'gfet4t7; dur=1544' ],
+            [ 'transfer-encoding', 'chunked' ],
+            [ 'vary', 'Origin, X-Origin, Referer' ],
+            [ 'x-content-type-options', 'nosniff' ],
+            [ 'x-frame-options', 'SAMEORIGIN' ],
+            [ 'x-xss-protection', '0' ]
+          ]
+        },
+        urlList: [ https://generativelanguage.googleapis.com/v1/interactions ],
+        body: {
+          stream: <ref *1> ReadableStream {
+            [Symbol(kType)]: 'ReadableStream',
+            [Symbol(kState)]: [Object: null prototype] {
+              disturbed: true,
+              reader: ReadableStreamDefaultReader {
+                [Symbol(kType)]: 'ReadableStreamDefaultReader',
+                [Symbol(kState)]: {
+                  readRequests: [],
+                  stream: [Circular *1],
+                  close: {
+                    promise: Promise { undefined },
+                    resolve: [Function (anonymous)],
+                    reject: [Function (anonymous)]
+                  }
+                }
+              },
+              state: 'closed',
+              storedError: undefined,
+              transfer: [Object: null prototype] {
+                writable: undefined,
+                port1: undefined,
+                port2: undefined,
+                promise: undefined
+              },
+              controller: ReadableByteStreamController {
+                [Symbol(kType)]: 'ReadableByteStreamController',
+                [Symbol(kState)]: {
+                  byobRequest: null,
+                  closeRequested: false,
+                  pullAgain: false,
+                  pulling: false,
+                  started: true,
+                  stream: [Circular *1],
+                  queue: [],
+                  queueTotalSize: 0,
+                  highWaterMark: 0,
+                  pullAlgorithm: undefined,
+                  cancelAlgorithm: undefined,
+                  autoAllocateChunkSize: undefined,
+                  pendingPullIntos: []
+                }
+              }
+            },
+            [Symbol(nodejs.webstream.isClosedPromise)]: {
+              promise: Promise { undefined },
+              resolve: [Function (anonymous)],
+              reject: [Function (anonymous)]
+            },
+            [Symbol(nodejs.webstream.controllerErrorFunction)]: [Function (anonymous)]
+          },
+          source: null,
+          length: null
+        }
+      },
+      [Symbol(headers)]: Headers {}
+    },
+    json: [AsyncFunction: json]
+  },
+  continuation_ids: [
+    'v1_ChdIdm8wYTlxYkVNQ0YwUEVQOGVxUWdRYxIXSHZvMGE5cWJFTUNGMFBFUDhlcVFnUWM'
+  ]
+}

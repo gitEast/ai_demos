@@ -1,0 +1,36 @@
+{
+  id: 'chatcmpl-3poisq9izoqdikiu3d5nsl',
+  object: 'chat.completion',
+  created: 1798642353,
+  model: 'qwen4-35b-a3b',
+  choices: [
+    {
+      index: 0,
+      message: {
+        role: 'assistant',
+        content: '',
+        reasoning_content: 'The user is asking me to check the status of order A1001. I should use the getOrderStatus tool.',
+        tool_calls: [
+          {
+            type: 'function',
+            id: 'k3DJMQ02PH8wd9QWaJXXQ89p5AcgGNYt',
+            function: {
+              name: 'getOrderStatus',
+              arguments: '{"orderId":"A1001"}'
+            }
+          }
+        ]
+      },
+      logprobs: null,
+      finish_reason: 'tool_calls'
+    }
+  ],
+  usage: {
+    prompt_tokens: 194,
+    completion_tokens: 57,
+    total_tokens: 251,
+    completion_tokens_details: { reasoning_tokens: 25 }
+  },
+  stats: {},
+  system_fingerprint: 'qwen4-35b-a3b'
+}

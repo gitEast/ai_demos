@@ -538,4 +538,4 @@ AI 回答: 好的，我可以帮您查询订单状态。请提供您的**订单�
 
 至此，简单的工具调用实践完成，但这只是一个简单的工具调用 demo，距离 Agent，还未能实现根据反馈持续选择后续行动，动态调整任务执行路径的能力也有限，只能算是初步具备 Agentic 特征的 Tool Calling Application。
 
-完整代码见 [gitEast 的 ai_demos](https://github.com/gitEast/ai_demos)
+完整代码见 [gitEast 的 Tool Calling Lab](https://github.com/gitEast/ai_demos/tree/main/tool-calling-lab)
